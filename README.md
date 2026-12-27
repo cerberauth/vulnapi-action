@@ -1,14 +1,14 @@
 <!-- markdownlint-disable MD033 MD041 MD013 -->
 <!-- textlint-disable -->
 <p align="center">
-    <img src="https://vulnapi.cerberauth.com/logo-ascii-text-art.png" height="150" alt="vulnapi logo">
+    <img src=".github/assets/logo-ascii-text-art.png" height="150" alt="vulnapi logo">
 </p>
 <!-- textlint-enable -->
 <!-- markdownlint-enable MD033 MD041 MD013 -->
 
 ---
 
-[![Join Discord](https://img.shields.io/discord/1242773130137833493?label=Discord&style=for-the-badge)](https://vulnapi.cerberauth.com/discord)
+[![Join Discord](https://img.shields.io/discord/1242773130137833493?label=Discord&style=for-the-badge)](https://www.cerberauth.com/community)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/cerberauth/vulnapi/ci.yml?branch=main&label=core%20build&style=for-the-badge)](https://github.com/cerberauth/vulnapi/actions/workflows/ci.yml)
 ![Latest version](https://img.shields.io/github/v/release/cerberauth/vulnapi?sort=semver&style=for-the-badge)
 [![Github Repo Stars](https://img.shields.io/github/stars/cerberauth/vulnapi?style=for-the-badge)](https://github.com/cerberauth/vulnapi)
@@ -29,7 +29,7 @@ Use this action to scan your project for vulnerabilities with VulnAPI.
 ## Vulnerabilities Detected
 
 All the vulnerabilities detected by the project are listed at this URL:
-[API Vulnerabilities Detected](https://vulnapi.cerberauth.com/docs/vulnerabilities?utm_source=github&utm_medium=readme).
+[API Vulnerabilities Detected](https://www.cerberauth.com/docs/vulnapi/vulnerabilities/?utm_source=github&utm_medium=readme).
 
 > More vulnerabilities and best practices will be added in future releases. If
 > you have any suggestions or requests for additional vulnerabilities or best
