@@ -166,9 +166,14 @@ jobs:
 | report-url        | false    | HTTP endpoint to POST the full report to.                                                       |                     |
 | report-format     | false    | Format for `report-url`.                                                                        | `json`              |
 | report-headers    | false    | Extra headers for `report-url`, one `Key: Value` per line.                                      |                     |
+| min-confidence    | false    | `tentative`, `firm` or `confirmed`; empty keeps the tool default.                               | `''`                |
 | show-all-findings | false    | Show every finding in the terminal output.                                                      | `false`             |
 | no-color          | false    | Disable ANSI colors in terminal output.                                                         | `false`             |
 | quiet             | false    | Suppress the terminal display of the report.                                                    | `false`             |
+
+From the vulnapi release which adds `--min-confidence`, `tentative` findings no
+longer fail the step by default, except for checks selected with `scans`. Set
+`min-confidence: tentative` to fail on them.
 
 ## Outputs
 

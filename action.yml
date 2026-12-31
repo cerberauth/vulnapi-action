@@ -104,6 +104,14 @@ inputs:
     required: false
     default: ''
 
+  min-confidence:
+    description:
+      'Least confidence of the findings which fail the step and show in the
+      terminal: tentative, firm or confirmed. Left empty, vulnapi uses firm, or
+      any confidence with scans. Needs a vulnapi version with --min-confidence.'
+    required: false
+    default: ''
+
   show-all-findings:
     description:
       'Show every finding in the terminal output, not only the ones at or above
