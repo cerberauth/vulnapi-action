@@ -319,6 +319,23 @@ describe('main.ts', () => {
     })
   })
 
+  it.each([
+    [{ 'min-confidence': 'confirmed' }, ['--min-confidence=confirmed']],
+    [{}, []]
+  ])('passes min-confidence only when set: %j', async (inputs, expected) => {
+    mockInputs({
+      version: 'latest',
+      curl: 'curl http://localhost:8080',
+      ...inputs
+    })
+
+    await run()
+
+    expect(
+      vulnapiArgs().filter((arg) => arg.startsWith('--min-confidence'))
+    ).toEqual(expected)
+  })
+
   it('passes report-url and display inputs through to vulnapi', async () => {
     mockInputs({
       version: 'latest',

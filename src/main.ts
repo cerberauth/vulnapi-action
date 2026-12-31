@@ -90,6 +90,11 @@ function getCommonArgs(version: string) {
     commonArgs.push(`--proxy=${proxy}`)
   }
 
+  const minConfidence = getInput('min-confidence')
+  if (minConfidence) {
+    commonArgs.push(`--min-confidence=${minConfidence}`)
+  }
+
   const severityThreshold = getInput('severityThreshold')
   if (severityThreshold) {
     commonArgs.push(`--severity-threshold=${severityThreshold}`)
